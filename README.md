@@ -24,4 +24,4 @@
 
 ---
 
-<a href="https://vxrp.kr/"><img src="./assets/vxrp.svg" width="66" alt="VXRP"></a> &nbsp; [vxrp.kr](https://vxrp.kr/) &nbsp; · &nbsp; [solved.ac](https://solved.ac/eundaeng/)
+<a href="https://vxrp.kr/"><img src="./assets/vxrp.svg" width="66" alt="VXRP"></a> &nbsp; [vxrp.kr](https://vxrp.kr/) &nbsp; · &nbsp; [solved.ac](https://solved.ac/u/verp)

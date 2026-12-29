@@ -22,6 +22,10 @@
   말소리를 듣고 화자의 출신 지역을 지도에서 맞히는 게임입니다. 실제 출신지와 가까울수록 높은 점수를 받습니다.
 </p>
 
+<p align="center">
+  <a href="https://vxrp.kr/api/updates"><img src="https://vxrp.kr/api/updates?receipt=1" width="460" alt="VXRP 업데이트 영수증 · 프로젝트별 최신 업데이트일과 버전 보기"></a>
+</p>
+
 ---
 
 <a href="https://vxrp.kr/"><img src="./assets/vxrp.svg" width="66" alt="VXRP"></a> &nbsp; [vxrp.kr](https://vxrp.kr/) &nbsp; · &nbsp; [solved.ac](https://solved.ac/u/verp)
